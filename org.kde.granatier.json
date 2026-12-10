@@ -28,8 +28,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkdegames-26.08.3.tar.xz",
-                    "sha256": "a543fe657621366b4cd9da7cba56a1844f66f8c9cc9fb616f08f0c5513f33d1a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkdegames-26.12.0.tar.xz",
+                    "sha256": "2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -45,8 +45,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/granatier-26.08.3.tar.xz",
-                    "sha256": "287d68b895458c1774852a23b64a786aa49eac4091aeaa2a6d7c6b15460ef642",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/granatier-26.12.0.tar.xz",
+                    "sha256": "9435468fd55f67579116acd51f567d8ff2fa1a1523eb0e08a5f33040aa9fae23",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
